@@ -44,7 +44,16 @@ self.csv_file = "attendance_records.csv"  # Output CSV file
 
 ## Usage
 
-1. **Ensure all required files are present:**
+## Adding New Persons
+
+1.To add new persons to the system:
+
+* Use the existing `data_collect.ipynb` to collect face images
+* Run `consolidate_data.ipynb` to prepare the training data
+* Train the model using `Face_Detection (1).ipynb`
+4. Restart the attendance system
+
+2. **Ensure all required files are present:**
    - `final_model.h5` - Trained face recognition model
    - `haarcascade_frontalface_default.xml` - Haar Cascade classifier
    - `data/labels.p` - Label encoder for person names
