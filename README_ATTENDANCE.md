@@ -48,10 +48,12 @@ self.csv_file = "attendance_records.csv"  # Output CSV file
 
 1.To add new persons to the system:
 
+* Create a folder named 'images'
 * Use the existing `data_collect.ipynb` to collect face images
+* Create a folder named 'data'
 * Run `consolidate_data.ipynb` to prepare the training data
 * Train the model using `Face_Detection (1).ipynb`
-4. Restart the attendance system
+* Restart the attendance system
 
 2. **Ensure all required files are present:**
    - `final_model.h5` - Trained face recognition model
@@ -122,16 +124,6 @@ The `attendance_records.csv` file contains:
 - The camera runs in a separate thread to prevent GUI freezing
 - If issues occur, click "Stop System" and restart
 - Check console for error messages
-
-## Adding New Persons
-
-To add new persons to the system:
-
-1. Use the existing `data_collect.ipynb` to collect face images
-2. Run `consolidate_data.ipynb` to prepare the training data
-3. Retrain the model using `Face_Detection (1).ipynb`
-4. Replace `final_model.h5` and `data/labels.p` with new versions
-5. Restart the attendance system
 
 ## System Requirements
 
