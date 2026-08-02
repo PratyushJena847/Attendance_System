@@ -1,0 +1,8 @@
+tkinter
+opencv-python (cv2)
+numpy
+pickle
+keras/tensorflow
+scikit-learn
+PIL (Pillow)
+pandas
